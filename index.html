@@ -46,7 +46,7 @@
                     <li class="nav__bar-item"><a class="nav__bar-link text-descr" href="pricing.html">Pricing</a></li>
                 </ul>
                 <div class="nav-btns">
-                    <button class="btn btn-white btn-text btn-text-black">List your car</button>
+                    <button class="btn btn-white btn-text btn-text-black" type="button" popovertarget="signup">List your car</button>
                     <button class="btn btn-green btn-text btn-text-white">Browse cars</button>
                 </div>
             </div>
@@ -58,8 +58,8 @@
                     <h1>Turn idle hours on your car into income.</h1>
                     <p class="first-title">Short-term peer-to-peer rentals when you are not driving. You set availability; verified drivers book nearby.</p>
                     <div class="promo-cta">
-                        <button class="btn btn-green">Start earning</button>
-                        <button class="btn btn-white">See cars near me</button>
+                        <button class="btn btn-green" type="button" popovertarget="signup"><a class="btn-text btn-text-white btn-link">Start earning</a></button>
+                        <button class="btn btn-white"><a class="btn-text btn-text-black btn-link" href="catalog.html">See cars near me</a></button>
                     </div>
                 </div>
                 <div class="promo__wrapper-map">
@@ -268,6 +268,80 @@
             </div>
         </div>
     </section>
+    <div class="modal" id="signup" popover aria-labelledby="signup-title">
+        <div class="modal__head">
+            <span class="modal__label">List your car</span>
+            <button class="modal__close" type="button" popovertarget="signup" popovertargetaction="hide" aria-label="Close"><span class="icon icon_x" aria-hidden="true"></span></button>
+        </div>
+        <h2 class="title modal__title" id="signup-title">Create your account</h2>
+        <p class="text-descr modal__intro">Two minutes to sign up. Right after, you'll add your car, a few photos and the hours it's free.</p>
+        <ol class="modal__steps">
+            <li class="modal__step modal__step_active">Account</li>
+            <li class="modal__step">Your car</li>
+            <li class="modal__step">Idle hours &amp; price</li>
+        </ol>
+        <div class="modal__social">
+            <button class="btn btn-white btn-block" type="button">Continue with Google</button>
+            <button class="btn btn-white btn-block" type="button">Continue with Apple</button>
+        </div>
+        <p class="modal__divider">or with email</p>
+        <form class="form" action="#" method="post">
+            <fieldset class="fieldset">
+                <legend class="field__label">I want to</legend>
+                <div class="segmented">
+                    <label><input type="radio" name="role" value="owner" checked><span>List my car</span></label>
+                    <label><input type="radio" name="role" value="renter"><span>Rent cars</span></label>
+                    <label><input type="radio" name="role" value="both"><span>Both</span></label>
+                </div>
+            </fieldset>
+            <div class="form__row">
+                <label class="field">
+                    <span class="field__label">First name</span>
+                    <input class="field__input" type="text" name="first_name" autocomplete="given-name" required>
+                </label>
+                <label class="field">
+                    <span class="field__label">Last name</span>
+                    <input class="field__input" type="text" name="last_name" autocomplete="family-name" required>
+                </label>
+            </div>
+            <label class="field">
+                <span class="field__label">Email</span>
+                <input class="field__input" type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+            </label>
+            <div class="form__row">
+                <label class="field">
+                    <span class="field__label">Phone</span>
+                    <input class="field__input" type="tel" name="phone" autocomplete="tel" placeholder="+45 12 34 56 78" required>
+                </label>
+                <label class="field">
+                    <span class="field__label">City</span>
+                    <select class="field__input" name="city">
+                        <option>Copenhagen</option>
+                        <option>Aarhus</option>
+                        <option>Odense</option>
+                        <option>Aalborg</option>
+                        <option>Kolding</option>
+                        <option>Esbjerg</option>
+                    </select>
+                </label>
+            </div>
+            <label class="field">
+                <span class="field__label">Password</span>
+                <input class="field__input" type="password" name="password" autocomplete="new-password" minlength="8" required>
+                <span class="field__hint">At least 8 characters.</span>
+            </label>
+            <label class="check">
+                <input type="checkbox" name="terms" required>
+                <span>I'm 21 or older and agree to the <a href="legal.html#terms">Terms</a> and <a href="legal.html#privacy">Privacy policy</a>.</span>
+            </label>
+            <label class="check">
+                <input type="checkbox" name="tips">
+                <span>Send me tips on earning with my car (optional).</span>
+            </label>
+            <button class="btn btn-green btn-block form__submit" type="submit">Create account &amp; add my car</button>
+        </form>
+        <p class="text-descr modal__foot">Already have an account? <button class="btn-link" type="button" popovertarget="login">Log in</button></p>
+    </div>
     <script type="module" src="/src/js/main.js"></script>
 </body>
 </html>

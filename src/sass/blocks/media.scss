@@ -1,6 +1,12 @@
 @use "/src/sass/base/variable.scss" as *;
 
 @media screen and (min-width: 576px) {
+    .promo {
+        .nav_active {
+            height: 155px;
+        }
+    }
+
     .promo__wrapper {
         &-map {
             width: 100%;
@@ -10,8 +16,9 @@
                 height: 100%;
                 aspect-ratio: unset;
             }
-        } 
+        }     
     }
+
     .SocProof {
         &__slider {
             height: 215px;
@@ -53,6 +60,7 @@
             display: none;
         }
         .nav {
+            height: 65px;
             &__bar {
                 padding: 10px 13px;
                 display: flex;
@@ -66,11 +74,11 @@
                     gap: 20px;
                     list-style-type: none;
                     padding-left: 0;
-                    
+                    transform: translateY(3px);
                 }
                 &-link {
                     text-decoration: none;
-                    
+                    align-items: center;
                 }
             }
             &-btns {

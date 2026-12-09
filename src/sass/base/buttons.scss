@@ -10,14 +10,23 @@
     font-weight: 600;
     font-size: 14px;
     text-decoration: none;
+    a {
+        text-decoration: none;
+    }
 }
 
 .btn-white {
     background-color: $light;
     border: 1px solid #c9d3d7;
+    a {
+        color: $black;
+    }
 }
 .btn-green {
     background-color: $spring-green;
     border: none;
     color: $white;
+    a {
+        color: $white;
+    }
 }
