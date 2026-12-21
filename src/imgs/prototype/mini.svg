@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="600" y1="0" x2="600" y2="700" gradientUnits="userSpaceOnUse"><stop stop-color="#E9E4DE"/><stop offset="1" stop-color="#F5EADC"/></linearGradient>
+    <linearGradient id="car" x1="354" y1="333" x2="866" y2="515" gradientUnits="userSpaceOnUse"><stop stop-color="#E35C4D"/><stop offset="1" stop-color="#A8322C"/></linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1200v700H0z"/>
+  <circle cx="967" cy="134" r="66" fill="#F4D59A" opacity=".8"/>
+  <path fill="#D4CDC1" d="M0 240h145v281H0z"/><path fill="#C7BFB4" d="M145 196h175v325H145z"/><path fill="#DDD5C7" d="M320 260h178v261H320z"/><path fill="#C9C4B9" d="M498 177h171v344H498z"/><path fill="#D6CEC1" d="M669 229h160v292H669z"/><path fill="#C8BFB3" d="M829 190h183v331H829z"/><path fill="#D7CFC4" d="M1012 254h188v267h-188z"/>
+  <g fill="#ECE5D8"><path d="M31 274h29v50H31zM82 274h29v50H82zM181 233h32v47h-32zM245 233h32v47h-32zM360 295h30v46h-30zM432 295h30v46h-30zM533 218h29v48h-29zM602 218h29v48h-29zM702 265h28v48h-28zM767 265h28v48h-28zM865 225h32v49h-32zM931 225h32v49h-32zM1054 289h30v47h-30zM1119 289h30v47h-30z"/></g>
+  <path fill="#B5B4A9" d="M0 521h1200v179H0z"/>
+  <path stroke="#EEE7D7" stroke-dasharray="35 35" stroke-width="7" d="M0 610h1200"/>
+  <ellipse cx="610" cy="530" rx="285" ry="22" fill="#473F38" opacity=".19"/>
+  <path fill="url(#car)" d="m350 464 20-91c8-36 37-64 75-72l77-17 63-83c14-18 36-29 59-29h117c28 0 53 12 70 33l83 101 62 26c25 11 41 36 41 63v74H350v-5Z"/>
+  <path fill="#E5D8C8" d="m551 275 54-72c10-13 25-21 41-21h53v95H551Zm176-95h31c18 0 35 8 46 22l63 73H727v-95Z"/>
+  <path fill="#472F2A" d="M350 447h686v39H350z"/>
+  <path fill="#F4E5B8" d="M356 425h30v19h-30zM1003 425h30v19h-30z"/>
+  <path fill="#403B35" d="M430 466a70 70 0 1 0 140 0 70 70 0 0 0-140 0Zm430 0a70 70 0 1 0 140 0 70 70 0 0 0-140 0Z"/>
+  <circle cx="500" cy="466" r="40" fill="#DDDCD2"/><circle cx="930" cy="466" r="40" fill="#DDDCD2"/>
+  <circle cx="500" cy="466" r="22" fill="#87847C"/><circle cx="930" cy="466" r="22" fill="#87847C"/>
+</svg>
