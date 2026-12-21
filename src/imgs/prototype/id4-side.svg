@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="600" y1="0" x2="600" y2="700" gradientUnits="userSpaceOnUse"><stop stop-color="#C9D8D6"/><stop offset="1" stop-color="#EDE5D4"/></linearGradient>
+    <linearGradient id="car" x1="321" y1="265" x2="905" y2="577" gradientUnits="userSpaceOnUse"><stop stop-color="#667C78"/><stop offset="1" stop-color="#344946"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v700H0z"/>
+  <circle cx="245" cy="135" r="88" fill="#F2E6C7" opacity=".75"/>
+  <path fill="#AEBEB2" d="M0 326c177-117 326-117 487 0 158-113 312-115 455-5 101-64 179-66 258-30v250H0V326Z"/>
+  <path fill="#879F8C" d="M0 418c181-74 311-72 458 2 179-92 329-87 484 6 101-59 179-56 258-20v173H0V418Z"/>
+  <path fill="#D2D1C2" d="M0 559h1200v141H0z"/>
+  <path fill="#858D85" d="m0 616 1200-23v107H0V616Z"/>
+  <ellipse cx="604" cy="544" rx="337" ry="34" fill="#253B35" opacity=".25"/>
+  <path fill="url(#car)" d="m272 468 32-112c14-49 57-84 109-91l106-14 94-105c21-23 51-36 82-36h118c49 0 94 25 120 67l79 126 86 43c35 17 56 52 56 91v78H272v-47Z"/>
+  <path fill="#BFD0C9" d="m525 259 63-74c14-17 35-27 58-27h72v104H525Zm219-104h21c33 0 64 16 82 43l39 61H744V155Z"/>
+  <path fill="#D4DFD8" d="m320 437 17-70c8-33 36-58 70-62l87-11-54 143H320Zm542-131 73 37h-73v-37Z"/>
+  <path fill="#253B35" d="M276 464h852v48H276z"/>
+  <path fill="#F1E1BC" d="M280 432h44v26h-44zM1085 427l37 19v13h-37z"/>
+  <path fill="#20312E" d="M386 492a82 82 0 1 0 164 0 82 82 0 0 0-164 0Zm524 0a82 82 0 1 0 164 0 82 82 0 0 0-164 0Z"/>
+  <circle cx="468" cy="492" r="48" fill="#D6DDD7"/><circle cx="992" cy="492" r="48" fill="#D6DDD7"/>
+  <circle cx="468" cy="492" r="27" fill="#7F9389"/><circle cx="992" cy="492" r="27" fill="#7F9389"/>
+</svg>
